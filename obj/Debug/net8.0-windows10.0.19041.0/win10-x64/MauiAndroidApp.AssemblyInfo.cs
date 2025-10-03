@@ -17,7 +17,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MauiAndroidApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+125aa1f4a17642306087a49616c51a31d353cb66")]
 [assembly: System.Reflection.AssemblyProductAttribute("MauiAndroidApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MauiAndroidApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
