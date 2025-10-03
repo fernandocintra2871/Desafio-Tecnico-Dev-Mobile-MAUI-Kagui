@@ -1,4 +1,4 @@
-# 📱 MauiAndroidApp - Desafio Técnico Kogui Mobile
+# 📱 Desafio Técnico Kogui Mobile
 
 Este projeto foi desenvolvido como parte do **Desafio Técnico – Dev Mobile (MAUI) – Kogui**.  
 O objetivo foi criar uma aplicação **.NET MAUI (Android)** utilizando **.NET 8**, consumindo a [The Color API](https://www.thecolorapi.com/) e exibindo informações em diferentes seções.
