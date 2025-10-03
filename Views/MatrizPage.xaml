@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAndroidApp.MatrizPage"
+             Title="Visualização da Matriz"
+             BackgroundColor="#0A0730"> 
+    <Grid VerticalOptions="Fill" 
+          HorizontalOptions="Fill">
+        
+        <VerticalStackLayout Spacing="20"
+                             Padding="30"
+                             VerticalOptions="Center" 
+                             HorizontalOptions="Center"> 
+            
+            <Border Stroke="#322DA5" 
+                    StrokeThickness="3" 
+                    StrokeShape="RoundRectangle 10" 
+                    BackgroundColor="#0A0730" 
+                    Padding="20"> <VerticalStackLayout Spacing="10">
+                    
+                    <Label x:Name="MatrixDisplayLabel"
+                           FontSize="4"
+                           FontFamily="Monospace"
+                           HorizontalTextAlignment="Center"
+                           LineHeight="1.2"
+                           Text="Carregando matriz..."
+                           TextColor="#F35DA3" /> 
+                    
+                    <Label Text="XÍCARA"
+                           FontSize="Title"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           TextColor="White" />
+                    
+                </VerticalStackLayout>
+            </Border>
+                   
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

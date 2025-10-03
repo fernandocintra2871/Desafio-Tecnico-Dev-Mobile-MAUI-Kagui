@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAndroidApp.Views.CardsApiPage" 
+             Title="Seção 2: Listagem dos Cards e Frase"
+             xmlns:viewmodels="clr-namespace:MauiAndroidApp.ViewModels"
+             xmlns:models="clr-namespace:MauiAndroidApp.Models"
+             
+             BackgroundColor="#0A0730"> <ContentPage.BindingContext>
+        <viewmodels:CoresViewModel />
+    </ContentPage.BindingContext>
+    
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="15">
+            <CollectionView ItemsSource="{Binding ListaDeCoresApi}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="models:ChaveCor">
+                        
+                        <Border Padding="15" Margin="0, 8" StrokeShape="RoundRectangle 10" 
+                                StrokeThickness="0" BackgroundColor="#322DA5">
+                            <VerticalStackLayout Spacing="5">
+                                
+                                <Label Text="{Binding COR}" 
+                                       FontSize="Medium" 
+                                       FontAttributes="Bold" 
+                                       TextColor="White"/>
+                                
+                                <Label Text="{Binding HEX}" 
+                                       FontSize="Small" 
+                                       TextColor="White" />
+
+                            </VerticalStackLayout>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <BoxView HeightRequest="2" Color="#322DA5" Margin="0, 20" />
+            
+            <Label Text="Frase Formada:" 
+                   FontSize="Small" 
+                   TextColor="White" />
+            
+            <Label Text="{Binding FraseFormada}" 
+                   FontSize="Medium" 
+                   FontAttributes="Bold" 
+                   TextColor="White" 
+                   LineBreakMode="WordWrap" />
+                   
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

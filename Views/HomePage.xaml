@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAndroidApp.Views.HomePage"
+             Title="DESAFIO TÉCNICO – DEV MOBILE (MAUI)"
+             BackgroundColor="#0A0730">  <VerticalStackLayout Spacing="25" Padding="30" VerticalOptions="Center">
+        
+        <Label Text="Navegue pelas Seções do Desafio" 
+               FontSize="Title" 
+               HorizontalOptions="Start" 
+               TextColor="White"/>
+
+        <Button Text="1. Listagem dos Itens Gerados" 
+                Clicked="GoToCoresPage_Clicked"
+                BackgroundColor="#322DA5" 
+                HeightRequest="55" />
+        
+        <Button Text="2. Listagem dos Cards e Frase" 
+                Clicked="GoToCardsPage_Clicked"
+                BackgroundColor="#322DA5" 
+                HeightRequest="55" />
+        
+        <Button Text="3. Exibição da Matriz" 
+                Clicked="GoToMatrizPage_Clicked"
+                BackgroundColor="#322DA5" 
+                HeightRequest="55" />
+        
+    </VerticalStackLayout>
+</ContentPage>
